@@ -1,0 +1,48 @@
+PoE2 Route — third-party notices
+
+PoE2 Route's own code, route data, texts, design and icon: see LICENSE.txt.
+The files below come from, or are derived from, other people's work.
+
+------------------------------------------------------------------------------------------------------------------
+1. Path of Building Community (PoE2) — passive tree and gem data in builds.json
+   https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2
+
+Copyright (c) 2016 David Gowor
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------------------------------------------------
+2. Leveling build guides — the leveling plans in builds.json are learned from public build guides: Maxroll
+   (https://maxroll.gg/poe2/build-guides) and leveling guides published on Mobalytics (https://mobalytics.gg/poe-2)
+   by Fubgun, GuyThatDies, Woolie, lundburgerr, DEADRABB1T, snoobae85, FGKorbyn21, animeprincess, Raxxanterax,
+   Ronarray, CaptainLance9 and Path of Evening (read from the Build Planner files those pages offer to download).
+   The autobuild follows one guide at a time and shows its author and a link to it. Guides belong to their authors.
+   If you are a guide author and want your guide left out, open an issue and it will be removed.
+
+3. Russian names of gems and passives — official trade data of pathofexile.com, and poe2db.tw
+   (https://poe2db.tw/ru/) for names missing there; Russian names of gem tags as poe2db.tw shows them.
+   Gem descriptions in the gem tooltips, and the wording of item properties in the guides' gear (stat descriptions,
+   base items, unique items) — RePoE's export of the Path of Exile 2 game data (https://repoe-fork.github.io/poe2/).
+   The guides' gear itself (autobuild) comes from the same public guides as the leveling plans (item 2).
+   Links to the pictures of gems and items, Russian item names and the Russian wording of item properties —
+   Exiled Exchange 2's item and stat data (MIT License, https://github.com/Kvan7/Exiled-Exchange-2). The pictures themselves are loaded from the game's own servers
+   (web.poecdn.com) and are the property of Grinding Gear Games.
+
+4. Path of Exile, its zone, item, skill and character names are the property of Grinding Gear Games.
+   This product isn't affiliated with or endorsed by Grinding Gear Games in any way.

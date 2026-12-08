@@ -1,0 +1,58 @@
+PoE2 Route — License
+Copyright (c) 2026 Wybe01. All rights reserved.
+
+PoE2 Route ("the Software") is free of charge, but it is not open source. The author keeps all rights to the
+Software: the program, its route data, texts, design and icon.
+
+YOU MAY
+  1. Download the Software from its official page, https://github.com/Wybe01/PoE2Route, and use it on your own
+     computers, for free, for any non-commercial purpose — including while streaming or recording videos.
+  2. Tell others about it and share a link to the official page.
+
+YOU MAY NOT, without the author's written permission
+  1. Sell the Software, ask for money or anything else for it, or bundle it with something that is sold.
+  2. Publish or distribute the Software or its files anywhere else (other sites, file hosts, launchers, packs),
+     in whole or in part, changed or unchanged.
+  3. Change, decompile or disassemble the Software, or use its code, data, texts, design or icon in another product.
+  4. Present the Software, or anything made from it, as your own, or remove or change the author's name.
+
+Forks of this repository on GitHub are possible under GitHub's own terms, but this license gives no other rights.
+
+NO WARRANTY. The Software is provided "as is", without warranty of any kind. The author is not liable for any
+damage or loss arising from its use.
+
+Third-party data used by the Software and its licenses: see THIRD-PARTY-NOTICES.txt.
+
+PoE2 Route is a fan-made tool. It isn't affiliated with or endorsed by Grinding Gear Games in any way.
+Path of Exile is a trademark of Grinding Gear Games.
+
+------------------------------------------------------------------------------------------------------------------
+
+PoE2 Route — лицензия (перевод; при расхождении действует английский текст выше)
+© 2026 Wybe01. Все права защищены.
+
+PoE2 Route («Программа») бесплатна, но это не открытый код. Все права на Программу — программу, данные маршрута,
+тексты, оформление и значок — принадлежат автору.
+
+МОЖНО
+  1. Скачивать Программу с её официальной страницы https://github.com/Wybe01/PoE2Route и пользоваться ею на своих
+     компьютерах бесплатно в любых некоммерческих целях — в том числе на стримах и в видео.
+  2. Рассказывать о ней и делиться ссылкой на официальную страницу.
+
+НЕЛЬЗЯ без письменного разрешения автора
+  1. Продавать Программу, брать за неё деньги или что-либо ещё, включать её в то, что продаётся.
+  2. Выкладывать или распространять Программу или её файлы где-либо ещё (другие сайты, файлообменники, лаунчеры,
+     сборки) — целиком или частями, изменёнными или нет.
+  3. Изменять, декомпилировать или дизассемблировать Программу, использовать её код, данные, тексты, оформление или
+     значок в другом продукте.
+  4. Выдавать Программу или сделанное из неё за своё, удалять или менять имя автора.
+
+Форки этого репозитория на GitHub возможны по правилам самого GitHub, но никаких других прав эта лицензия не даёт.
+
+БЕЗ ГАРАНТИЙ. Программа предоставляется «как есть», без каких-либо гарантий. Автор не отвечает за ущерб или потери
+от её использования.
+
+Чужие данные, которые использует Программа, и их лицензии — в THIRD-PARTY-NOTICES.txt.
+
+PoE2 Route — фанатская программа. Она никак не связана с Grinding Gear Games и не одобрена ими.
+Path of Exile — товарный знак Grinding Gear Games.
